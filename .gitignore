@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# VSCode
+.vscode/
+
+# PyCharm
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Data, outputs and checkpoints
+data/
+outputs/
+checkpoints/
+logs/
+*.pt
+
+# Archive (keep locally but don't track in repo)
+archive/
+
+# Misc
+*.log
+*.bak
